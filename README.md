@@ -283,6 +283,4 @@ For the best results:
 
 ## License
 
-Use, edit, and distribute this resource according to your server or repository license.
-
-If you plan to publish this on GitHub, add your preferred license file to the repository root.
+GPL‑3.0
