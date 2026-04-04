@@ -1,6 +1,6 @@
 # rsg-bagdetect
 
-`rsg-bagdetect` is a small RedM resource that changes how inventory opens based on whether the player is currently wearing a satchel.
+`rsg-bagdetect` is a small RedM resource for the RSG framework that changes how inventory opens based on whether the player is currently wearing a satchel.
 
 If the satchel is on, it opens the normal full inventory.
 
